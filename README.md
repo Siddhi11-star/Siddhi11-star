@@ -39,7 +39,7 @@
   <tr>
     <td width="65%" valign="top">
       <p>
-        Hi there! I'm <b></b>, an AI & Data Science developer passionate about building intelligent systems, exploring Large Language Models, and developing high-impact software.
+        Hi there! I'm <b> SIDDHI BORAWAKE </b>, an AI & Data Science developer passionate about building intelligent systems, exploring Large Language Models, and developing high-impact software.
       </p>
       <ul>
         <li>🎓 <b>Education & Focus:</b> Artificial Intelligence & Data Science</li>

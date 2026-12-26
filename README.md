@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Custom Pixel-Art Tech Banner -->
-  <img src="assets/banner.svg" alt="Hii! I'm Siddhi ✨" width="100%" />
+  <img src="assets/banner.svg" alt="Hii!  I'm Siddhi ✨" width="100%" />
 
   <br/><br/>
 

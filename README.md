@@ -1,5 +1,14 @@
 <div align="center">
 
+  <!-- Custom Pixel-Art Tech Banner -->
+  <img src="assets/banner.svg" alt="Hii!  I'm Siddhi ✨" width="100%" />
+
+  <br/><br/>
+
+  <!-- Interactive 3-Card Feature Grid & Tagline -->
+  <img src="assets/feature-cards.svg" alt="Feature Cards • Continuous Learner • Innovator" width="100%" />
+
+  <br/>
 
 
   <!-- Animated Typing Subtitle -->
